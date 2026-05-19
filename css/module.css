@@ -1,0 +1,29 @@
+.header__wrapper{
+    margin: 33px 0;
+}
+.header__container{
+    gap: 54px;
+}
+.header__links{
+    gap: 46px;
+}
+/*hero*/
+.hero__container{
+    margin-top: 160px;
+align-items: center;
+text-align: center;
+}
+.hero__text{
+    margin-top: 10px;
+}
+.hero__btn{
+    margin-top: 88px;
+}
+/*about me*/
+.about__container{
+    margin-top: 240px;
+    justify-content: space-between;
+}
+.about__content{
+    gap: 24px;
+}

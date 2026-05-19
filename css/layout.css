@@ -1,0 +1,25 @@
+/*header*/
+.header__wrapper{
+    display: flex;
+    justify-content: space-between;
+
+}
+.header__container{
+    display: flex;
+}
+.header__links{
+    display: flex;
+}
+/*hero*/
+.hero__container{
+    display: flex;
+    flex-direction: column;
+}
+/*about me*/
+.about__container{
+    display: flex;
+}
+.about__content{
+    display: flex;
+    flex-direction: column;
+}
