@@ -17,6 +17,7 @@
 body{
     background-color: var(--color-bg);
     padding: 0 146px;
+    color: var(--color-text);
 }
 a{
     all: unset;

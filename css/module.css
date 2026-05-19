@@ -1,4 +1,4 @@
-.header__wrapper{
+ .header__wrapper{
     margin: 33px 0;
 }
 .header__container{
@@ -26,4 +26,104 @@ text-align: center;
 }
 .about__content{
     gap: 24px;
+}
+/*my works*/
+.works{
+    margin-top:260px;
+}
+.works__title{
+    align-items: center;
+    gap: 54px;
+}
+/*review*/
+.review{
+    justify-content: space-between;
+    gap: 56px;
+    margin-top:160px
+}
+/*footer*/
+.footer__container {
+    margin-top: 220px;          
+    padding: 0 20px;           
+}
+
+/* ВЕРХНИЙ БЛОК: Призыв и Email */
+.footer__top {
+    display: flex;
+    flex-direction: column;    
+    gap: 10px;                 
+    margin-bottom: 60px;  
+    align-items: center;     
+}
+
+.footer__subtitle {
+    font-size: 18px;
+    color: #A1A1AA;            
+}
+
+.footer__email {
+    font-size: 48px;           
+    font-weight: bold;
+    color: #FFFFFF;
+    text-decoration: none;     
+}
+
+/* СРЕДНИЙ БЛОК: Логотип и контакты (3 колонки) */
+.footer__middle {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;        
+    margin-bottom: 40px;            
+}
+
+/* Стили для адресной колонки */
+.footer__address {
+    font-style: normal;       
+    line-height: 1.6;          
+    color: #E4E4E7;
+}
+
+/* Стили для колонки с телефоном и соцсетями */
+.footer__contacts {
+    display: flex;
+    flex-direction: column;    
+    gap: 15px;                 
+    align-items: flex-end;     
+}
+
+.footer__phone {
+    font-size: 20px;
+    font-weight: 600;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+/* Блок иконками соцсетей */
+.footer__socials {
+    display: flex;
+    gap: 12px;                 /* Расстояние между иконками */
+}
+
+.footer__socials a img {
+    width: 24px;               /* Размер иконок */
+    height: 24px;
+}
+
+/* РАЗДЕЛИТЕЛЬНАЯ ЛИНИЯ */
+.footer hr {
+    border: none;
+    border-top: 1px solid #3F3F46; /* Цвет линии */
+    margin: 0 0 30px 0;            /* Отступ только снизу, до копирайта */
+}
+
+/* НИЖНИЙ БЛОК: Копирайт */
+.footer__bottom {
+    display: flex;
+    justify-content: center; 
+}
+
+.footer__copy {
+    font-size: 14px;
+    color: #71717A;
+    text-align: center;
 }
